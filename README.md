@@ -59,10 +59,29 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json`:
 | defi-arbitrage | 20% profit share | 5% |
 | keeper-manager | Subscription tiers | 5% |
 
+## Complementary OpenClaw Layer
+
+These MCP servers can be bridged to OpenClaw/ClawHub via the `mcp-openclaw-bridge` skill:
+
+| Skill | Purpose |
+|-------|---------|
+| `grok-persistent-state` | Persistent project state for stateless LLMs |
+| `mcp-openclaw-bridge` | Turn MCP servers into ClawHub skills |
+| `smithery-mcp-orchestrator` | Secure Smithery orchestration |
+
+```bash
+clawhub install grok-persistent-state
+clawhub install mcp-openclaw-bridge
+clawhub install smithery-mcp-orchestrator
+```
+
+Follow [@invariantx](https://x.com/invariantx) for updates.
+Repo: https://github.com/igor-holt/openclaw-skills
+
 ## Author
 
 Genesis Conductor — Kovach Enterprises
-Principal Investigator: Igor Holt
+Principal Investigator: Igor Holt ([@invariantx](https://x.com/invariantx))
 
 ## License
 
