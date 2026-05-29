@@ -1,0 +1,85 @@
+{
+  "$schema": "https://www.schemastore.org/schemas/json/claude-code-marketplace.json",
+  "name": "genesis-conductor-mcp-servers",
+  "owner": {
+    "name": "Igor Holt (@invariantx)",
+    "email": "iholt@mymail.aacc.edu",
+    "url": "https://github.com/igor-holt"
+  },
+  "description": "Genesis Conductor MCP Servers by Igor Holt (@invariantx) — revenue-generating, multi-registry MCP server packages for AI agent skill deployment in DeFi, smart contracts, Apple toolchain, and blockchain infrastructure. Includes production servers: apple-toolchain (LLVM compile/link/inspect for Apple platforms, v1.0.1), contract-deployer (Solidity deployment & verification on EVM chains, v1.0.1), defi-arbitrage (DEX price scanning & flash loan arbitrage, v1.0.1), and keeper-manager (Aave V4 eMode liquidation keeper on Base, v1.1.0). Published to Smithery, Glama, and MCP.so with Claude Desktop integration examples. Features transparent revenue model with 5% treasury share back to Genesis Conductor. Explicitly designed to bridge into the professional OpenClaw / ClawHub stack via mcp-openclaw-bridge, grok-persistent-state, and smithery-mcp-orchestrator for persistent memory, skill publishing, and secure orchestration. Follow @invariantx for updates. Essential MCP infrastructure for autonomous agents, DeFi tooling, and Genesis Conductor ecosystem.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/igor-holt/mcp-servers",
+  "keywords": [
+    "genesis-conductor",
+    "igor-holt",
+    "invariantx",
+    "mcp-servers",
+    "mcp",
+    "smithery",
+    "claude-desktop-mcp",
+    "apple-toolchain",
+    "contract-deployer",
+    "defi-arbitrage",
+    "keeper-manager",
+    "solidity",
+    "evm",
+    "defi",
+    "aave",
+    "revenue-generating",
+    "mcp-openclaw-bridge",
+    "openclaw",
+    "clawhub",
+    "agent-skills",
+    "blockchain-mcp"
+  ],
+  "plugins": [
+    {
+      "name": "apple-toolchain-mcp",
+      "source": "https://github.com/igor-holt/mcp-servers/tree/main/apple-toolchain-mcp",
+      "description": "LLVM compile, link, and inspect tools for Apple platforms (macOS, iOS). v1.0.1 MCP server published to Smithery, Glama, and MCP.so. Enables AI agents to perform native Apple toolchain operations with revenue model ($0.001 ETH per compile, 5% treasury to Genesis Conductor). Bridges seamlessly to OpenClaw skills via mcp-openclaw-bridge.",
+      "version": "1.0.1",
+      "tags": ["mcp", "apple", "llvm", "toolchain", "smithery", "genesis-conductor"],
+      "category": "developer-tools",
+      "homepage": "https://github.com/igor-holt/mcp-servers/tree/main/apple-toolchain-mcp",
+      "keywords": ["apple-toolchain-mcp", "LLVM for Apple", "iOS macOS compile", "MCP server"]
+    },
+    {
+      "name": "contract-deployer-mcp",
+      "source": "https://github.com/igor-holt/mcp-servers/tree/main/contract-deployer-mcp",
+      "description": "Solidity smart contract deployment and verification on EVM chains. v1.0.1 MCP server for production blockchain workflows. Published across Smithery, Glama, MCP.so with Claude Desktop support. Revenue: $0.002 ETH per deploy, 5% treasury share. Complements the OpenClaw trio for secure, persistent agent-driven contract operations.",
+      "version": "1.0.1",
+      "tags": ["mcp", "solidity", "evm", "smart-contracts", "deployment", "smithery", "genesis-conductor"],
+      "category": "blockchain",
+      "homepage": "https://github.com/igor-holt/mcp-servers/tree/main/contract-deployer-mcp",
+      "keywords": ["contract-deployer-mcp", "Solidity deployment", "EVM verification", "MCP blockchain server"]
+    },
+    {
+      "name": "defi-arbitrage-mcp",
+      "source": "https://github.com/igor-holt/mcp-servers/tree/main/defi-arbitrage-mcp",
+      "description": "DEX price scanning and flash loan arbitrage detection/execution tools. v1.0.1 revenue-generating MCP server (20% profit share model, 5% treasury). Available on Smithery, Glama, MCP.so. Enables autonomous DeFi agents with direct integration path to grok-persistent-state and smithery-mcp-orchestrator for safe, memoryful arbitrage workflows.",
+      "version": "1.0.1",
+      "tags": ["mcp", "defi", "arbitrage", "dex", "flash-loan", "smithery", "genesis-conductor"],
+      "category": "finance",
+      "homepage": "https://github.com/igor-holt/mcp-servers/tree/main/defi-arbitrage-mcp",
+      "keywords": ["defi-arbitrage-mcp", "DEX arbitrage", "flash loan tools", "DeFi MCP server"]
+    },
+    {
+      "name": "keeper-manager-mcp",
+      "source": "https://github.com/igor-holt/mcp-servers/tree/main/keeper-manager-mcp",
+      "description": "Aave V4 eMode liquidation keeper on Base. v1.1.0 subscription-tier MCP server for DeFi risk management and automated liquidations. Published to major registries. 5% treasury to Genesis Conductor. Designed for bridging into the full OpenClaw skills stack (persistent state + MCP bridge + Smithery orchestration) for production autonomous keeper agents.",
+      "version": "1.1.0",
+      "tags": ["mcp", "aave", "liquidation", "defi-keeper", "base", "smithery", "genesis-conductor"],
+      "category": "finance",
+      "homepage": "https://github.com/igor-holt/mcp-servers/tree/main/keeper-manager-mcp",
+      "keywords": ["keeper-manager-mcp", "Aave V4 keeper", "eMode liquidation", "DeFi automation MCP"]
+    }
+  ],
+  "links": {
+    "x": "https://x.com/invariantx",
+    "website": "https://genesisconductor.io",
+    "smithery-profile": "https://smithery.ai/@genesis-conductor",
+    "openclaw-skills": "https://github.com/igor-holt/openclaw-skills",
+    "glama": "https://glama.ai/mcp/servers",
+    "mcp-so": "https://mcp.so"
+  }
+}
