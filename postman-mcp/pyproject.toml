@@ -1,0 +1,17 @@
+[project]
+name = "postman-mcp"
+version = "1.0.0"
+description = "MCP server for Postman API operations - workspaces, collections, environments, and collection runs for agent-native API quality"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0.0",
+    "fastmcp>=2.0.0",
+]
+
+[project.scripts]
+postman-mcp = "postman_mcp:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

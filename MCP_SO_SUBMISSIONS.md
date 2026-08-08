@@ -92,3 +92,23 @@ Fill in:
 - Name: [server name]
 - URL: [GitHub URL above]
 - Server Config: [JSON above]
+
+---
+
+## 6. Postman MCP
+
+**Type:** MCP Server
+**Name:** postman
+**URL:** https://github.com/igor-holt/mcp-servers/tree/main/postman-mcp
+**Server Config:**
+```json
+{
+  "mcpServers": {
+    "postman": {
+      "command": "python3",
+      "args": ["-m", "postman_mcp"],
+      "env": {"POSTMAN_API_KEY": "PMAK-..."}
+    }
+  }
+}
+```

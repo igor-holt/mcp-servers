@@ -1,0 +1,11 @@
+{
+  "name": "postman",
+  "version": "1.0.0",
+  "description": "MCP server for Postman API operations - agent-native API QA with workspaces, collections, environments, and collection runs",
+  "repository": {"type": "git", "url": "https://github.com/igor-holt/mcp-servers"},
+  "keywords": ["mcp", "postman", "api-testing", "collections", "qa", "monetized"],
+  "author": "Genesis Conductor",
+  "license": "MIT",
+  "runtime": "python",
+  "tools": ["postman_health", "postman_list_workspaces", "postman_list_collections", "postman_get_collection", "postman_list_environments", "postman_get_environment", "postman_run_collection"]
+}

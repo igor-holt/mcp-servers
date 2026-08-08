@@ -8,25 +8,51 @@
       "id": "apple-toolchain",
       "path": "apple-toolchain-mcp",
       "version": "1.0.1",
-      "registries": ["smithery", "glama", "mcp-so"]
+      "registries": [
+        "smithery",
+        "glama",
+        "mcp-so"
+      ]
     },
     {
       "id": "contract-deployer",
       "path": "contract-deployer-mcp",
       "version": "1.0.1",
-      "registries": ["smithery", "glama", "mcp-so"]
+      "registries": [
+        "smithery",
+        "glama",
+        "mcp-so"
+      ]
     },
     {
       "id": "defi-arbitrage",
       "path": "defi-arbitrage-mcp",
       "version": "1.0.1",
-      "registries": ["smithery", "glama", "mcp-so"]
+      "registries": [
+        "smithery",
+        "glama",
+        "mcp-so"
+      ]
     },
     {
       "id": "keeper-manager",
       "path": "keeper-manager-mcp",
       "version": "1.1.0",
-      "registries": ["smithery", "glama", "mcp-so"]
+      "registries": [
+        "smithery",
+        "glama",
+        "mcp-so"
+      ]
+    },
+    {
+      "id": "postman",
+      "path": "postman-mcp",
+      "version": "1.0.0",
+      "registries": [
+        "smithery",
+        "glama",
+        "mcp-so"
+      ]
     }
   ],
   "revenue": {
