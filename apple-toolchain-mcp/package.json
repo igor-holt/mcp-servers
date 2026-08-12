@@ -12,13 +12,19 @@
     "prepare": "npm run build"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0"
+    "@modelcontextprotocol/sdk": "^1.30.0"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
     "typescript": "^5.0.0"
   },
-  "keywords": ["mcp", "apple", "llvm", "clang", "compilation"],
+  "keywords": [
+    "mcp",
+    "apple",
+    "llvm",
+    "clang",
+    "compilation"
+  ],
   "author": "Genesis Conductor",
   "license": "MIT"
 }
