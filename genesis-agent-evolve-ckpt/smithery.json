@@ -1,0 +1,9 @@
+{
+  "name": "genesis-agent-evolve-ckpt",
+  "description": "Living MCP checkpoint. Agents evolve against the IQLP antiderivative elite and report GAII vs pinned public agentic suites.",
+  "startCommand": {
+    "type": "stdio",
+    "configSchema": {"type": "object", "properties": {}},
+    "commandFunction": "() => ({ command: 'python3', args: ['server.py'] })"
+  }
+}
