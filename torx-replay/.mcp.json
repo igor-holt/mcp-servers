@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "torx-replay": {
+      "type": "http",
+      "url": "https://torx-replay.igorholt.chatgpt.site/api/mcp"
+    }
+  }
+}
